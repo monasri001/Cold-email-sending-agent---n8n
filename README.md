@@ -1,1 +1,1 @@
-Cold-email-sending-agent---n8n
+Cold-email-sending-agent
