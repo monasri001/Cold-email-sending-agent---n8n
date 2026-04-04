@@ -1,1 +1,1 @@
-Cold-email-sending-agent
+Cold-email-sending
